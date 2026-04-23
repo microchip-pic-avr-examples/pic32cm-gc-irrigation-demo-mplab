@@ -1,0 +1,221 @@
+configVersion: 1.0.0
+componentName: sys_input
+coreVersion: 5.8.4
+device: PIC32CM5112GC00100
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: sys_input
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: gfx
+  type: package
+  version: v3.16.3
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments: {}
+  elementPosition:
+    attributes:
+      id: Group0
+    children:
+    - children:
+      - attributes:
+          id: sys_input
+          x: '866'
+          y: '239'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    INPUT_SYS_DEMO_MODE_H:
+      attributes:
+        id: INPUT_SYS_DEMO_MODE_H
+      children:
+      - children:
+        - attributes:
+            id: enabled
+          children:
+          - type: Value
+            value: 'false'
+          type: Boolean
+        type: Attributes
+      type: File
+    INPUT_SYS_DEMO_MODE_C:
+      attributes:
+        id: INPUT_SYS_DEMO_MODE_C
+      children:
+      - children:
+        - attributes:
+            id: enabled
+          children:
+          - type: Value
+            value: 'false'
+          type: Boolean
+        type: Attributes
+      type: File
+    enableDemoMode:
+      attributes:
+        id: enableDemoMode
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    TransformTouchCoords:
+      attributes:
+        id: TransformTouchCoords
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    TransformTouchCoords_DisplayW:
+      attributes:
+        id: TransformTouchCoords_DisplayW
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: '320'
+          type: User
+        type: Values
+      type: Integer
+    TransformTouchCoords_DisplayH:
+      attributes:
+        id: TransformTouchCoords_DisplayH
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: '480'
+          type: User
+        type: Values
+      type: Integer
+    TransformTouchCoords_TouchW:
+      attributes:
+        id: TransformTouchCoords_TouchW
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: '320'
+          type: User
+        type: Values
+      type: Integer
+    TransformTouchCoords_TouchH:
+      attributes:
+        id: TransformTouchCoords_TouchH
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: '480'
+          type: User
+        type: Values
+      type: Integer
+    TransformTouchCoords_InvertX:
+      attributes:
+        id: TransformTouchCoords_InvertX
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TransformTouchCoords_InvertY:
+      attributes:
+        id: TransformTouchCoords_InvertY
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    TransformTouchCoords_Orientation:
+      attributes:
+        id: TransformTouchCoords_Orientation
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: Combo
+    TransformTouchCoords_SwapXY:
+      attributes:
+        id: TransformTouchCoords_SwapXY
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+  userData: {}

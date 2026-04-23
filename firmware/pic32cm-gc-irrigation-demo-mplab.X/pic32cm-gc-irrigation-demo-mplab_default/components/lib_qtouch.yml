@@ -1,0 +1,1699 @@
+configVersion: 1.0.0
+componentName: lib_qtouch
+coreVersion: 5.8.4
+device: PIC32CM5112GC00100
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: lib_qtouch
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: touch
+  type: package
+  version: v3.20.1
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments:
+    children:
+    - children:
+      - attributes:
+          id: SW_Timer
+        children:
+        - children:
+          - attributes:
+              id: enabled
+            children:
+            - type: Value
+              value: 'true'
+            type: Boolean
+          type: Attributes
+        type: GenericDependency
+      - attributes:
+          id: Touch_timer
+        children:
+        - children:
+          - attributes:
+              id: enabled
+            children:
+            - type: Value
+              value: 'false'
+            type: Boolean
+          type: Attributes
+        type: DirectDependency
+      - attributes:
+          id: lib_acquire
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: ptc
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: ptc_Acq_Engine
+            type: String
+          type: Attributes
+        type: DirectDependency
+      type: Attachments
+    type: lib_qtouch
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: lib_qtouch
+          x: '361'
+          y: '457'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    DISABLE_AUTOTUNE_CSD:
+      attributes:
+        id: DISABLE_AUTOTUNE_CSD
+      children:
+      - children:
+        - attributes:
+            id: lib_qtouch
+            value: 'true'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    ENABLE_SCROLLER:
+      attributes:
+        id: ENABLE_SCROLLER
+      children:
+      - children:
+        - attributes:
+            id: lib_qtouch
+            value: 'false'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    FTL_X_INFO:
+      attributes:
+        id: FTL_X_INFO
+      children:
+      - children:
+        - attributes:
+            id: lib_qtouch
+            value: X(19),X(7),X(8),X(19),X(7),X(8),X(19),X(7),X(8),X(19),X(7),X(8)
+          type: Dynamic
+        type: Values
+      type: String
+    FTL_Y_INFO:
+      attributes:
+        id: FTL_Y_INFO
+      children:
+      - children:
+        - attributes:
+            id: lib_qtouch
+            value: Y(20),Y(20),Y(20),Y(5),Y(5),Y(5),Y(6),Y(6),Y(6),Y(4),Y(4),Y(4)
+          type: Dynamic
+        type: Values
+      type: String
+    GET_PTC_CLOCK_FREQUENCY:
+      attributes:
+        id: GET_PTC_CLOCK_FREQUENCY
+      children:
+      - children:
+        - attributes:
+            id: lib_qtouch
+            value: '4000000'
+          type: Dynamic
+        type: Values
+      type: Integer
+    HELPER_STATE:
+      attributes:
+        id: HELPER_STATE
+      children:
+      - children:
+        - attributes:
+            value: '{"alert":true,"matrix":{"xSignals":["X7","X8","X19"],"ySignals":["Y4","Y5","Y6","Y20"]},"target":{"xSignals":["X7  (PA03)","X8  (PA04)","X19  (PC00)"],"ySignals":["Y4  (PA00)","Y5  (PA01)","Y6  (PA02)","Y20  (PC01)"]}}'
+          type: User
+        type: Values
+      type: String
+    MUTL-X-INPUT_0:
+      attributes:
+        id: MUTL-X-INPUT_0
+      children:
+      - children:
+        - attributes:
+            value: '19'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-X-INPUT_1:
+      attributes:
+        id: MUTL-X-INPUT_1
+      children:
+      - children:
+        - attributes:
+            value: '7'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-X-INPUT_10:
+      attributes:
+        id: MUTL-X-INPUT_10
+      children:
+      - children:
+        - attributes:
+            value: '7'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-X-INPUT_11:
+      attributes:
+        id: MUTL-X-INPUT_11
+      children:
+      - children:
+        - attributes:
+            value: '8'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-X-INPUT_2:
+      attributes:
+        id: MUTL-X-INPUT_2
+      children:
+      - children:
+        - attributes:
+            value: '8'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-X-INPUT_3:
+      attributes:
+        id: MUTL-X-INPUT_3
+      children:
+      - children:
+        - attributes:
+            value: '19'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-X-INPUT_4:
+      attributes:
+        id: MUTL-X-INPUT_4
+      children:
+      - children:
+        - attributes:
+            value: '7'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-X-INPUT_5:
+      attributes:
+        id: MUTL-X-INPUT_5
+      children:
+      - children:
+        - attributes:
+            value: '8'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-X-INPUT_6:
+      attributes:
+        id: MUTL-X-INPUT_6
+      children:
+      - children:
+        - attributes:
+            value: '19'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-X-INPUT_7:
+      attributes:
+        id: MUTL-X-INPUT_7
+      children:
+      - children:
+        - attributes:
+            value: '7'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-X-INPUT_8:
+      attributes:
+        id: MUTL-X-INPUT_8
+      children:
+      - children:
+        - attributes:
+            value: '8'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-X-INPUT_9:
+      attributes:
+        id: MUTL-X-INPUT_9
+      children:
+      - children:
+        - attributes:
+            value: '19'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-Y-INPUT_0:
+      attributes:
+        id: MUTL-Y-INPUT_0
+      children:
+      - children:
+        - attributes:
+            value: '20'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-Y-INPUT_1:
+      attributes:
+        id: MUTL-Y-INPUT_1
+      children:
+      - children:
+        - attributes:
+            value: '20'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-Y-INPUT_10:
+      attributes:
+        id: MUTL-Y-INPUT_10
+      children:
+      - children:
+        - attributes:
+            value: '4'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-Y-INPUT_11:
+      attributes:
+        id: MUTL-Y-INPUT_11
+      children:
+      - children:
+        - attributes:
+            value: '4'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-Y-INPUT_2:
+      attributes:
+        id: MUTL-Y-INPUT_2
+      children:
+      - children:
+        - attributes:
+            value: '20'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-Y-INPUT_3:
+      attributes:
+        id: MUTL-Y-INPUT_3
+      children:
+      - children:
+        - attributes:
+            value: '5'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-Y-INPUT_4:
+      attributes:
+        id: MUTL-Y-INPUT_4
+      children:
+      - children:
+        - attributes:
+            value: '5'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-Y-INPUT_5:
+      attributes:
+        id: MUTL-Y-INPUT_5
+      children:
+      - children:
+        - attributes:
+            value: '5'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-Y-INPUT_6:
+      attributes:
+        id: MUTL-Y-INPUT_6
+      children:
+      - children:
+        - attributes:
+            value: '6'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-Y-INPUT_7:
+      attributes:
+        id: MUTL-Y-INPUT_7
+      children:
+      - children:
+        - attributes:
+            value: '6'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-Y-INPUT_8:
+      attributes:
+        id: MUTL-Y-INPUT_8
+      children:
+      - children:
+        - attributes:
+            value: '6'
+          type: User
+        type: Values
+      type: KeyValueSet
+    MUTL-Y-INPUT_9:
+      attributes:
+        id: MUTL-Y-INPUT_9
+      children:
+      - children:
+        - attributes:
+            value: '4'
+          type: User
+        type: Values
+      type: KeyValueSet
+    PTC_CLOCK_FREQ:
+      attributes:
+        id: PTC_CLOCK_FREQ
+      children:
+      - children:
+        - attributes:
+            id: lib_qtouch
+            value: GCLK_ID_35_FREQ:sync
+          type: Dynamic
+        - attributes:
+            value: GCLK_ID_35_FREQ
+          type: User
+        type: Values
+      type: String
+    SENSE_TECHNOLOGY:
+      attributes:
+        id: SENSE_TECHNOLOGY
+      children:
+      - children:
+        - attributes:
+            value: '1'
+          type: User
+        type: Values
+      type: KeyValueSet
+    TOUCH_CHAN_ENABLE_CNT:
+      attributes:
+        id: TOUCH_CHAN_ENABLE_CNT
+      children:
+      - children:
+        - attributes:
+            value: '12'
+          type: User
+        type: Values
+      type: Integer
+    TOUCH_ENABLE_CH_0:
+      attributes:
+        id: TOUCH_ENABLE_CH_0
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_CH_1:
+      attributes:
+        id: TOUCH_ENABLE_CH_1
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_CH_10:
+      attributes:
+        id: TOUCH_ENABLE_CH_10
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_CH_11:
+      attributes:
+        id: TOUCH_ENABLE_CH_11
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_CH_2:
+      attributes:
+        id: TOUCH_ENABLE_CH_2
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_CH_3:
+      attributes:
+        id: TOUCH_ENABLE_CH_3
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_CH_4:
+      attributes:
+        id: TOUCH_ENABLE_CH_4
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_CH_5:
+      attributes:
+        id: TOUCH_ENABLE_CH_5
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_CH_6:
+      attributes:
+        id: TOUCH_ENABLE_CH_6
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_CH_7:
+      attributes:
+        id: TOUCH_ENABLE_CH_7
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_CH_8:
+      attributes:
+        id: TOUCH_ENABLE_CH_8
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_CH_9:
+      attributes:
+        id: TOUCH_ENABLE_CH_9
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_KEY_0:
+      attributes:
+        id: TOUCH_ENABLE_KEY_0
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_KEY_1:
+      attributes:
+        id: TOUCH_ENABLE_KEY_1
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_KEY_10:
+      attributes:
+        id: TOUCH_ENABLE_KEY_10
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_KEY_11:
+      attributes:
+        id: TOUCH_ENABLE_KEY_11
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_KEY_2:
+      attributes:
+        id: TOUCH_ENABLE_KEY_2
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_KEY_3:
+      attributes:
+        id: TOUCH_ENABLE_KEY_3
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_KEY_4:
+      attributes:
+        id: TOUCH_ENABLE_KEY_4
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_KEY_5:
+      attributes:
+        id: TOUCH_ENABLE_KEY_5
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_KEY_6:
+      attributes:
+        id: TOUCH_ENABLE_KEY_6
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_KEY_7:
+      attributes:
+        id: TOUCH_ENABLE_KEY_7
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_KEY_8:
+      attributes:
+        id: TOUCH_ENABLE_KEY_8
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_ENABLE_KEY_9:
+      attributes:
+        id: TOUCH_ENABLE_KEY_9
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_KEY_ENABLE_CNT:
+      attributes:
+        id: TOUCH_KEY_ENABLE_CNT
+      children:
+      - children:
+        - attributes:
+            value: '12'
+          type: User
+        type: Values
+      type: Integer
+    TOUCH_LOADED:
+      attributes:
+        id: TOUCH_LOADED
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_PRE_GENERATE:
+      attributes:
+        id: TOUCH_PRE_GENERATE
+      children:
+      - children:
+        - attributes:
+            id: lib_qtouch
+            value: 'true'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    TOUCH_SCRIPT_EVENT:
+      attributes:
+        id: TOUCH_SCRIPT_EVENT
+      children:
+      - children:
+        - attributes:
+            id: lib_qtouch
+            value: ptcclock
+          type: Dynamic
+        type: Values
+      type: String
+    USE_SYS_TIME:
+      attributes:
+        id: USE_SYS_TIME
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    DEF_NOD_AKS0:
+      attributes:
+        id: DEF_NOD_AKS0
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_AKS1:
+      attributes:
+        id: DEF_NOD_AKS1
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_AKS2:
+      attributes:
+        id: DEF_NOD_AKS2
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_AKS3:
+      attributes:
+        id: DEF_NOD_AKS3
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_AKS4:
+      attributes:
+        id: DEF_NOD_AKS4
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_AKS5:
+      attributes:
+        id: DEF_NOD_AKS5
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_AKS6:
+      attributes:
+        id: DEF_NOD_AKS6
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_AKS7:
+      attributes:
+        id: DEF_NOD_AKS7
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_AKS8:
+      attributes:
+        id: DEF_NOD_AKS8
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_AKS9:
+      attributes:
+        id: DEF_NOD_AKS9
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_AKS10:
+      attributes:
+        id: DEF_NOD_AKS10
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_AKS11:
+      attributes:
+        id: DEF_NOD_AKS11
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_SENSOR_DET_THRESHOLD0:
+      attributes:
+        id: DEF_SENSOR_DET_THRESHOLD0
+      children:
+      - children:
+        - attributes:
+            value: '45'
+          type: User
+        type: Values
+      type: Integer
+    DEF_SENSOR_DET_THRESHOLD1:
+      attributes:
+        id: DEF_SENSOR_DET_THRESHOLD1
+      children:
+      - children:
+        - attributes:
+            value: '45'
+          type: User
+        type: Values
+      type: Integer
+    DEF_SENSOR_DET_THRESHOLD2:
+      attributes:
+        id: DEF_SENSOR_DET_THRESHOLD2
+      children:
+      - children:
+        - attributes:
+            value: '45'
+          type: User
+        type: Values
+      type: Integer
+    DEF_SEL_FREQ_INIT:
+      attributes:
+        id: DEF_SEL_FREQ_INIT
+      children:
+      - children:
+        - attributes:
+            value: '4'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_PTC_PRESCALER0:
+      attributes:
+        id: DEF_NOD_PTC_PRESCALER0
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_PTC_PRESCALER1:
+      attributes:
+        id: DEF_NOD_PTC_PRESCALER1
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_PTC_PRESCALER2:
+      attributes:
+        id: DEF_NOD_PTC_PRESCALER2
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_PTC_PRESCALER3:
+      attributes:
+        id: DEF_NOD_PTC_PRESCALER3
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_PTC_PRESCALER4:
+      attributes:
+        id: DEF_NOD_PTC_PRESCALER4
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_PTC_PRESCALER5:
+      attributes:
+        id: DEF_NOD_PTC_PRESCALER5
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_PTC_PRESCALER6:
+      attributes:
+        id: DEF_NOD_PTC_PRESCALER6
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_PTC_PRESCALER7:
+      attributes:
+        id: DEF_NOD_PTC_PRESCALER7
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_PTC_PRESCALER8:
+      attributes:
+        id: DEF_NOD_PTC_PRESCALER8
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_PTC_PRESCALER9:
+      attributes:
+        id: DEF_NOD_PTC_PRESCALER9
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_PTC_PRESCALER10:
+      attributes:
+        id: DEF_NOD_PTC_PRESCALER10
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_NOD_PTC_PRESCALER11:
+      attributes:
+        id: DEF_NOD_PTC_PRESCALER11
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_OVERSAMPLING0:
+      attributes:
+        id: DEF_DIGI_FILT_OVERSAMPLING0
+      children:
+      - children:
+        - attributes:
+            value: '6'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_OVERSAMPLING1:
+      attributes:
+        id: DEF_DIGI_FILT_OVERSAMPLING1
+      children:
+      - children:
+        - attributes:
+            value: '6'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_OVERSAMPLING2:
+      attributes:
+        id: DEF_DIGI_FILT_OVERSAMPLING2
+      children:
+      - children:
+        - attributes:
+            value: '6'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_OVERSAMPLING3:
+      attributes:
+        id: DEF_DIGI_FILT_OVERSAMPLING3
+      children:
+      - children:
+        - attributes:
+            value: '6'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_OVERSAMPLING4:
+      attributes:
+        id: DEF_DIGI_FILT_OVERSAMPLING4
+      children:
+      - children:
+        - attributes:
+            value: '6'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_OVERSAMPLING5:
+      attributes:
+        id: DEF_DIGI_FILT_OVERSAMPLING5
+      children:
+      - children:
+        - attributes:
+            value: '6'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_OVERSAMPLING6:
+      attributes:
+        id: DEF_DIGI_FILT_OVERSAMPLING6
+      children:
+      - children:
+        - attributes:
+            value: '6'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_OVERSAMPLING7:
+      attributes:
+        id: DEF_DIGI_FILT_OVERSAMPLING7
+      children:
+      - children:
+        - attributes:
+            value: '6'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_OVERSAMPLING8:
+      attributes:
+        id: DEF_DIGI_FILT_OVERSAMPLING8
+      children:
+      - children:
+        - attributes:
+            value: '6'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_OVERSAMPLING9:
+      attributes:
+        id: DEF_DIGI_FILT_OVERSAMPLING9
+      children:
+      - children:
+        - attributes:
+            value: '6'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_OVERSAMPLING10:
+      attributes:
+        id: DEF_DIGI_FILT_OVERSAMPLING10
+      children:
+      - children:
+        - attributes:
+            value: '6'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_OVERSAMPLING11:
+      attributes:
+        id: DEF_DIGI_FILT_OVERSAMPLING11
+      children:
+      - children:
+        - attributes:
+            value: '6'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_SENSOR_DET_THRESHOLD3:
+      attributes:
+        id: DEF_SENSOR_DET_THRESHOLD3
+      children:
+      - children:
+        - attributes:
+            value: '45'
+          type: User
+        type: Values
+      type: Integer
+    DEF_SENSOR_DET_THRESHOLD4:
+      attributes:
+        id: DEF_SENSOR_DET_THRESHOLD4
+      children:
+      - children:
+        - attributes:
+            value: '45'
+          type: User
+        type: Values
+      type: Integer
+    DEF_SENSOR_DET_THRESHOLD5:
+      attributes:
+        id: DEF_SENSOR_DET_THRESHOLD5
+      children:
+      - children:
+        - attributes:
+            value: '45'
+          type: User
+        type: Values
+      type: Integer
+    DEF_SENSOR_DET_THRESHOLD6:
+      attributes:
+        id: DEF_SENSOR_DET_THRESHOLD6
+      children:
+      - children:
+        - attributes:
+            value: '45'
+          type: User
+        type: Values
+      type: Integer
+    DEF_SENSOR_DET_THRESHOLD7:
+      attributes:
+        id: DEF_SENSOR_DET_THRESHOLD7
+      children:
+      - children:
+        - attributes:
+            value: '60'
+          type: User
+        type: Values
+      type: Integer
+    DEF_SENSOR_DET_THRESHOLD8:
+      attributes:
+        id: DEF_SENSOR_DET_THRESHOLD8
+      children:
+      - children:
+        - attributes:
+            value: '60'
+          type: User
+        type: Values
+      type: Integer
+    DEF_SENSOR_DET_THRESHOLD9:
+      attributes:
+        id: DEF_SENSOR_DET_THRESHOLD9
+      children:
+      - children:
+        - attributes:
+            value: '45'
+          type: User
+        type: Values
+      type: Integer
+    DEF_SENSOR_DET_THRESHOLD10:
+      attributes:
+        id: DEF_SENSOR_DET_THRESHOLD10
+      children:
+      - children:
+        - attributes:
+            value: '45'
+          type: User
+        type: Values
+      type: Integer
+    DEF_SENSOR_DET_THRESHOLD11:
+      attributes:
+        id: DEF_SENSOR_DET_THRESHOLD11
+      children:
+      - children:
+        - attributes:
+            value: '45'
+          type: User
+        type: Values
+      type: Integer
+    DEF_SENSOR_HYST0:
+      attributes:
+        id: DEF_SENSOR_HYST0
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_SENSOR_HYST1:
+      attributes:
+        id: DEF_SENSOR_HYST1
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_SENSOR_HYST2:
+      attributes:
+        id: DEF_SENSOR_HYST2
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_SENSOR_HYST3:
+      attributes:
+        id: DEF_SENSOR_HYST3
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_SENSOR_HYST4:
+      attributes:
+        id: DEF_SENSOR_HYST4
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_SENSOR_HYST5:
+      attributes:
+        id: DEF_SENSOR_HYST5
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_SENSOR_HYST6:
+      attributes:
+        id: DEF_SENSOR_HYST6
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_SENSOR_HYST7:
+      attributes:
+        id: DEF_SENSOR_HYST7
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_SENSOR_HYST8:
+      attributes:
+        id: DEF_SENSOR_HYST8
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_SENSOR_HYST9:
+      attributes:
+        id: DEF_SENSOR_HYST9
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_SENSOR_HYST10:
+      attributes:
+        id: DEF_SENSOR_HYST10
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_SENSOR_HYST11:
+      attributes:
+        id: DEF_SENSOR_HYST11
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_MAX_ON_DURATION:
+      attributes:
+        id: DEF_MAX_ON_DURATION
+      children:
+      - children:
+        - attributes:
+            value: '10'
+          type: User
+        type: Values
+      type: Integer
+    DEF_TOUCH_CHARGE_SHARE_DELAY0:
+      attributes:
+        id: DEF_TOUCH_CHARGE_SHARE_DELAY0
+      children:
+      - children:
+        - attributes:
+            value: '20'
+          type: User
+        type: Values
+      type: Integer
+    DEF_TOUCH_CHARGE_SHARE_DELAY1:
+      attributes:
+        id: DEF_TOUCH_CHARGE_SHARE_DELAY1
+      children:
+      - children:
+        - attributes:
+            value: '20'
+          type: User
+        type: Values
+      type: Integer
+    DEF_TOUCH_CHARGE_SHARE_DELAY2:
+      attributes:
+        id: DEF_TOUCH_CHARGE_SHARE_DELAY2
+      children:
+      - children:
+        - attributes:
+            value: '20'
+          type: User
+        type: Values
+      type: Integer
+    DEF_TOUCH_CHARGE_SHARE_DELAY3:
+      attributes:
+        id: DEF_TOUCH_CHARGE_SHARE_DELAY3
+      children:
+      - children:
+        - attributes:
+            value: '20'
+          type: User
+        type: Values
+      type: Integer
+    DEF_TOUCH_CHARGE_SHARE_DELAY4:
+      attributes:
+        id: DEF_TOUCH_CHARGE_SHARE_DELAY4
+      children:
+      - children:
+        - attributes:
+            value: '20'
+          type: User
+        type: Values
+      type: Integer
+    DEF_TOUCH_CHARGE_SHARE_DELAY5:
+      attributes:
+        id: DEF_TOUCH_CHARGE_SHARE_DELAY5
+      children:
+      - children:
+        - attributes:
+            value: '20'
+          type: User
+        type: Values
+      type: Integer
+    DEF_TOUCH_CHARGE_SHARE_DELAY6:
+      attributes:
+        id: DEF_TOUCH_CHARGE_SHARE_DELAY6
+      children:
+      - children:
+        - attributes:
+            value: '20'
+          type: User
+        type: Values
+      type: Integer
+    DEF_TOUCH_CHARGE_SHARE_DELAY7:
+      attributes:
+        id: DEF_TOUCH_CHARGE_SHARE_DELAY7
+      children:
+      - children:
+        - attributes:
+            value: '20'
+          type: User
+        type: Values
+      type: Integer
+    DEF_TOUCH_CHARGE_SHARE_DELAY8:
+      attributes:
+        id: DEF_TOUCH_CHARGE_SHARE_DELAY8
+      children:
+      - children:
+        - attributes:
+            value: '20'
+          type: User
+        type: Values
+      type: Integer
+    DEF_TOUCH_CHARGE_SHARE_DELAY9:
+      attributes:
+        id: DEF_TOUCH_CHARGE_SHARE_DELAY9
+      children:
+      - children:
+        - attributes:
+            value: '20'
+          type: User
+        type: Values
+      type: Integer
+    DEF_TOUCH_CHARGE_SHARE_DELAY10:
+      attributes:
+        id: DEF_TOUCH_CHARGE_SHARE_DELAY10
+      children:
+      - children:
+        - attributes:
+            value: '20'
+          type: User
+        type: Values
+      type: Integer
+    DEF_TOUCH_CHARGE_SHARE_DELAY11:
+      attributes:
+        id: DEF_TOUCH_CHARGE_SHARE_DELAY11
+      children:
+      - children:
+        - attributes:
+            value: '20'
+          type: User
+        type: Values
+      type: Integer
+    DEF_DIGI_FILT_GAIN0:
+      attributes:
+        id: DEF_DIGI_FILT_GAIN0
+      children:
+      - children:
+        - attributes:
+            value: '2'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_GAIN1:
+      attributes:
+        id: DEF_DIGI_FILT_GAIN1
+      children:
+      - children:
+        - attributes:
+            value: '2'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_GAIN2:
+      attributes:
+        id: DEF_DIGI_FILT_GAIN2
+      children:
+      - children:
+        - attributes:
+            value: '2'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_GAIN3:
+      attributes:
+        id: DEF_DIGI_FILT_GAIN3
+      children:
+      - children:
+        - attributes:
+            value: '2'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_GAIN4:
+      attributes:
+        id: DEF_DIGI_FILT_GAIN4
+      children:
+      - children:
+        - attributes:
+            value: '2'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_GAIN5:
+      attributes:
+        id: DEF_DIGI_FILT_GAIN5
+      children:
+      - children:
+        - attributes:
+            value: '2'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_GAIN6:
+      attributes:
+        id: DEF_DIGI_FILT_GAIN6
+      children:
+      - children:
+        - attributes:
+            value: '2'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_GAIN7:
+      attributes:
+        id: DEF_DIGI_FILT_GAIN7
+      children:
+      - children:
+        - attributes:
+            value: '2'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_GAIN8:
+      attributes:
+        id: DEF_DIGI_FILT_GAIN8
+      children:
+      - children:
+        - attributes:
+            value: '2'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_GAIN9:
+      attributes:
+        id: DEF_DIGI_FILT_GAIN9
+      children:
+      - children:
+        - attributes:
+            value: '2'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_GAIN10:
+      attributes:
+        id: DEF_DIGI_FILT_GAIN10
+      children:
+      - children:
+        - attributes:
+            value: '2'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_DIGI_FILT_GAIN11:
+      attributes:
+        id: DEF_DIGI_FILT_GAIN11
+      children:
+      - children:
+        - attributes:
+            value: '2'
+          type: User
+        type: Values
+      type: KeyValueSet
+    DEF_TOUCH_MEASUREMENT_PERIOD_MS:
+      attributes:
+        id: DEF_TOUCH_MEASUREMENT_PERIOD_MS
+      children:
+      - children:
+        - attributes:
+            value: '10'
+          type: User
+        type: Values
+      type: Integer
+    TOUCH_HOP_AUTO_LIB:
+      attributes:
+        id: TOUCH_HOP_AUTO_LIB
+      children:
+      - children:
+        - attributes:
+            id: enabled
+          children:
+          - type: Value
+            value: 'false'
+          type: Boolean
+        type: Attributes
+      type: Library
+    TOUCH_HOP_AUTO_HEADER:
+      attributes:
+        id: TOUCH_HOP_AUTO_HEADER
+      children:
+      - children:
+        - attributes:
+            id: enabled
+          children:
+          - type: Value
+            value: 'false'
+          type: Boolean
+        type: Attributes
+      type: File
+    FREQ_AUTOTUNE:
+      attributes:
+        id: FREQ_AUTOTUNE
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    TOUCH_HOP_LIB:
+      attributes:
+        id: TOUCH_HOP_LIB
+      children:
+      - children:
+        - attributes:
+            id: enabled
+          children:
+          - type: Value
+            value: 'false'
+          type: Boolean
+        type: Attributes
+      type: Library
+    TOUCH_HOP_HEADER:
+      attributes:
+        id: TOUCH_HOP_HEADER
+      children:
+      - children:
+        - attributes:
+            id: enabled
+          children:
+          - type: Value
+            value: 'false'
+          type: Boolean
+        type: Attributes
+      type: File
+    FREQ_HOP_MENU:
+      attributes:
+        id: FREQ_HOP_MENU
+      children:
+      - children:
+        - attributes:
+            id: enabled
+          children:
+          - type: Value
+            value: 'false'
+          type: Boolean
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      type: Menu
+    ENABLE_FREQ_HOP:
+      attributes:
+        id: ENABLE_FREQ_HOP
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    HOP_FREQ0:
+      attributes:
+        id: HOP_FREQ0
+      children:
+      - children:
+        - attributes:
+            value: '3'
+          type: User
+        type: Values
+      type: KeyValueSet
+    HOP_FREQ1:
+      attributes:
+        id: HOP_FREQ1
+      children:
+      - children:
+        - attributes:
+            value: '4'
+          type: User
+        type: Values
+      type: KeyValueSet
+    HOP_FREQ2:
+      attributes:
+        id: HOP_FREQ2
+      children:
+      - children:
+        - attributes:
+            value: '5'
+          type: User
+        type: Values
+      type: KeyValueSet
+  userData: {}

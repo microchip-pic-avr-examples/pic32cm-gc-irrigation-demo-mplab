@@ -1,0 +1,109 @@
+configVersion: 1.0.0
+componentName: Group0
+coreVersion: 5.8.4
+device: PIC32CM5112GC00100
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyGroupModule
+  name: Group0
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: CMSIS_5
+  type: package
+  version: 5.9.0
+- dependencyPackage: ''
+  name: core
+  type: package
+  version: v3.16.0
+- dependencyPackage: ''
+  name: coreMQTT
+  type: package
+  version: v5.0.0
+- dependencyPackage: ''
+  name: crypto
+  type: package
+  version: v3.8.2
+- dependencyPackage: ''
+  name: csp
+  type: package
+  version: v3.25.1
+- dependencyPackage: ''
+  name: gfx
+  type: package
+  version: v3.16.3
+- dependencyPackage: ''
+  name: net
+  type: package
+  version: v3.14.5
+- dependencyPackage: ''
+  name: paho.mqtt.embedded-c
+  type: package
+  version: v1.2.3
+- dependencyPackage: ''
+  name: touch
+  type: package
+  version: v3.20.1
+- dependencyPackage: ''
+  name: wireless_ble
+  type: package
+  version: v1.5.0
+- dependencyPackage: ''
+  name: wireless_pic32cxbz_wbz
+  type: package
+  version: v1.6.0
+- dependencyPackage: ''
+  name: wireless_rnbd
+  type: package
+  version: v2.0.7
+- dependencyPackage: ''
+  name: wireless_services
+  type: package
+  version: v2.0.1
+- dependencyPackage: ''
+  name: wireless_system_rnwf
+  type: package
+  version: v3.1.0
+- dependencyPackage: ''
+  name: wireless_wifi
+  type: package
+  version: v3.12.2
+- dependencyPackage: ''
+  name: wolfMQTT
+  type: package
+  version: v1.19.2
+- dependencyPackage: ''
+  name: wolfssl
+  type: package
+  version: v5.7.0
+- dependencyPackage: ''
+  name: zlib
+  type: package
+  version: v1.3.2
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments: {}
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: Group0
+          x: '351'
+          y: '17'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    GroupName:
+      attributes:
+        id: GroupName
+      children:
+      - children:
+        - attributes:
+            value: Graphics
+          type: User
+        type: Values
+      type: String
+  userData: {}

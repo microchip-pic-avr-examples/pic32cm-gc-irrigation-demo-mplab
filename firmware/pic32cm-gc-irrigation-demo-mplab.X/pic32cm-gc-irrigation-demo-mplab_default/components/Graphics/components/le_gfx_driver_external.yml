@@ -1,0 +1,1075 @@
+configVersion: 1.0.0
+componentName: le_gfx_driver_external
+coreVersion: 5.8.4
+device: PIC32CM5112GC00100
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: le_gfx_driver_external
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: gfx
+  type: package
+  version: v3.16.3
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments:
+    children:
+    - children:
+      - attributes:
+          id: Graphics Display
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: gfx_disp_mxt_cpro_320x480
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: gfx_display
+            type: String
+          type: Attributes
+        type: DirectDependency
+      - attributes:
+          id: Parallel Display Interface
+        children:
+        - children:
+          - attributes:
+              id: enabled
+            children:
+            - type: Value
+              value: 'false'
+            type: Boolean
+          type: Attributes
+        type: DirectDependency
+      - attributes:
+          id: SPI Display Interface
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: le_gfx_intf_spi4
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: le_gfx_intf_spi4
+            type: String
+          - attributes:
+              id: enabled
+            children:
+            - type: Value
+              value: 'true'
+            type: Boolean
+          type: Attributes
+        type: DirectDependency
+      - attributes:
+          id: gfx_driver_external
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: gfx_legato
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: gfx_driver
+            type: String
+          type: Attributes
+        type: DirectCapability
+      type: Attachments
+    type: le_gfx_driver_external
+  elementPosition:
+    attributes:
+      id: Group0
+    children:
+    - children:
+      - attributes:
+          id: le_gfx_driver_external
+          x: '647'
+          y: '305'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    BaseDriverType:
+      attributes:
+        id: BaseDriverType
+      children:
+      - children:
+        - attributes:
+            value: ILI9488
+          type: User
+        type: Values
+      type: Combo
+    Command0:
+      attributes:
+        id: Command0
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '58'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command0Comment:
+      attributes:
+        id: Command0Comment
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: Pixel Format Set
+          type: Dynamic
+        type: Values
+      type: String
+    Command0Parm0:
+      attributes:
+        id: Command0Parm0
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '5'
+          type: Dynamic
+        - attributes:
+            value: '85'
+          type: User
+        type: Values
+      type: Hex
+    Command0ParmsCount:
+      attributes:
+        id: Command0ParmsCount
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: Integer
+    Command1:
+      attributes:
+        id: Command1
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '233'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command1Comment:
+      attributes:
+        id: Command1Comment
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: Set Image Function
+          type: Dynamic
+        type: Values
+      type: String
+    Command1Parm0:
+      attributes:
+        id: Command1Parm0
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '1'
+          type: Dynamic
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: Hex
+    Command1ParmsCount:
+      attributes:
+        id: Command1ParmsCount
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: Integer
+    Command2:
+      attributes:
+        id: Command2
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '176'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command2Comment:
+      attributes:
+        id: Command2Comment
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: Interface Mode Control
+          type: Dynamic
+        type: Values
+      type: String
+    Command2Parm0:
+      attributes:
+        id: Command2Parm0
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '0'
+          type: Dynamic
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: Hex
+    Command2ParmsCount:
+      attributes:
+        id: Command2ParmsCount
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: Integer
+    Command3:
+      attributes:
+        id: Command3
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '54'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command3Comment:
+      attributes:
+        id: Command3Comment
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: Memory Access Control
+          type: Dynamic
+        type: Values
+      type: String
+    Command3Parm0:
+      attributes:
+        id: Command3Parm0
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '72'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command3ParmsCount:
+      attributes:
+        id: Command3ParmsCount
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: Integer
+    Command4:
+      attributes:
+        id: Command4
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '17'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command4Comment:
+      attributes:
+        id: Command4Comment
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: Sleep Out
+          type: Dynamic
+        type: Values
+      type: String
+    Command4ParmsCount:
+      attributes:
+        id: Command4ParmsCount
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Integer
+    Command5:
+      attributes:
+        id: Command5
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '41'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command5Comment:
+      attributes:
+        id: Command5Comment
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: Display On
+          type: Dynamic
+        type: Values
+      type: String
+    Command5ParmsCount:
+      attributes:
+        id: Command5ParmsCount
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Integer
+    ControllerName:
+      attributes:
+        id: ControllerName
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: ILI9488
+          type: Dynamic
+        type: Values
+      type: String
+    DisplayHeight:
+      attributes:
+        id: DisplayHeight
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '64'
+          type: Dynamic
+        - attributes:
+            value: '480'
+          type: User
+        type: Values
+      type: Integer
+    DisplayInterfaceType:
+      attributes:
+        id: DisplayInterfaceType
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: SPI 4-line
+          type: Dynamic
+        - attributes:
+            value: SPI 4-line
+          type: User
+        type: Values
+      type: Combo
+    DisplayWidth:
+      attributes:
+        id: DisplayWidth
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '128'
+          type: Dynamic
+        - attributes:
+            value: '320'
+          type: User
+        type: Values
+      type: Integer
+    InitCommandsCount:
+      attributes:
+        id: InitCommandsCount
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '6'
+          type: Dynamic
+        - attributes:
+            value: '7'
+          type: User
+        type: Values
+      type: Integer
+    MemoryWriteCommand:
+      attributes:
+        id: MemoryWriteCommand
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'false'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '44'
+          type: Dynamic
+        type: Values
+      type: Hex
+    PostResetDelay:
+      attributes:
+        id: PostResetDelay
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '30'
+          type: Dynamic
+        type: Values
+      type: Integer
+    SetXAddressCommand:
+      attributes:
+        id: SetXAddressCommand
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'false'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '42'
+          type: Dynamic
+        type: Values
+      type: Hex
+    SetYAddressCommand:
+      attributes:
+        id: SetYAddressCommand
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'false'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '43'
+          type: Dynamic
+        type: Values
+      type: Hex
+    DataWriteSize:
+      attributes:
+        id: DataWriteSize
+      children:
+      - children:
+        - attributes:
+            value: '8'
+          type: User
+        type: Values
+      type: Combo
+    Command4Delay:
+      attributes:
+        id: Command4Delay
+      children:
+      - children:
+        - attributes:
+            value: '5'
+          type: User
+        type: Values
+      type: Integer
+    Command5Delay:
+      attributes:
+        id: Command5Delay
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: Integer
+    Command6Comment:
+      attributes:
+        id: Command6Comment
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: ' Set Segment Remap Col127'
+          type: Dynamic
+        - attributes:
+            value: '000'
+          type: User
+        type: Values
+      type: String
+    Command6:
+      attributes:
+        id: Command6
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '161'
+          type: Dynamic
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: Hex
+    BlitBufferFunctionGenerateMode:
+      attributes:
+        id: BlitBufferFunctionGenerateMode
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: Stub
+          type: Dynamic
+        - attributes:
+            value: Use Bulk Write
+          type: User
+        type: Values
+      type: Combo
+    UseDCPinForParms:
+      attributes:
+        id: UseDCPinForParms
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: 'false'
+          type: Dynamic
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    Command4Parm0:
+      attributes:
+        id: Command4Parm0
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command6ParmsCount:
+      attributes:
+        id: Command6ParmsCount
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Integer
+    Command7Comment:
+      attributes:
+        id: Command7Comment
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: Output Scan Down
+          type: Dynamic
+        type: Values
+      type: String
+    Command7:
+      attributes:
+        id: Command7
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '200'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command7ParmsCount:
+      attributes:
+        id: Command7ParmsCount
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Integer
+    Command8Comment:
+      attributes:
+        id: Command8Comment
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: Set Com Pins
+          type: Dynamic
+        type: Values
+      type: String
+    Command8:
+      attributes:
+        id: Command8
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '218'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command8ParmsCount:
+      attributes:
+        id: Command8ParmsCount
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: Integer
+    Command8Parm0:
+      attributes:
+        id: Command8Parm0
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '18'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command9Comment:
+      attributes:
+        id: Command9Comment
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: Set Contrast Control Bank0
+          type: Dynamic
+        type: Values
+      type: String
+    Command9:
+      attributes:
+        id: Command9
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '129'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command9ParmsCount:
+      attributes:
+        id: Command9ParmsCount
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: Integer
+    Command9Parm0:
+      attributes:
+        id: Command9Parm0
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '239'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command10Comment:
+      attributes:
+        id: Command10Comment
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: Set PreCharge Period
+          type: Dynamic
+        type: Values
+      type: String
+    Command10:
+      attributes:
+        id: Command10
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '217'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command10ParmsCount:
+      attributes:
+        id: Command10ParmsCount
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: Integer
+    Command10Parm0:
+      attributes:
+        id: Command10Parm0
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '21'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command11Comment:
+      attributes:
+        id: Command11Comment
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: Set VCOMH Deselect Level
+          type: Dynamic
+        type: Values
+      type: String
+    Command11:
+      attributes:
+        id: Command11
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '219'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command11ParmsCount:
+      attributes:
+        id: Command11ParmsCount
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: Integer
+    Command11Parm0:
+      attributes:
+        id: Command11Parm0
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '8'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command12Comment:
+      attributes:
+        id: Command12Comment
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: GDRAM and Display On
+          type: Dynamic
+        type: Values
+      type: String
+    Command12:
+      attributes:
+        id: Command12
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '164'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command12ParmsCount:
+      attributes:
+        id: Command12ParmsCount
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Integer
+    Command13Comment:
+      attributes:
+        id: Command13Comment
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: Set Addressing Mode = Horizontal
+          type: Dynamic
+        type: Values
+      type: String
+    Command13:
+      attributes:
+        id: Command13
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '32'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command13ParmsCount:
+      attributes:
+        id: Command13ParmsCount
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: Integer
+    Command13Parm0:
+      attributes:
+        id: Command13Parm0
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command14Comment:
+      attributes:
+        id: Command14Comment
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: Set Normal Display
+          type: Dynamic
+        type: Values
+      type: String
+    Command14:
+      attributes:
+        id: Command14
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '166'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command14ParmsCount:
+      attributes:
+        id: Command14ParmsCount
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Integer
+    Command15Comment:
+      attributes:
+        id: Command15Comment
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: Set Display On
+          type: Dynamic
+        type: Values
+      type: String
+    Command15:
+      attributes:
+        id: Command15
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '175'
+          type: Dynamic
+        type: Values
+      type: Hex
+    Command15ParmsCount:
+      attributes:
+        id: Command15ParmsCount
+      children:
+      - children:
+        - attributes:
+            id: le_gfx_driver_external
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Integer
+  userData: {}

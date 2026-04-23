@@ -1,0 +1,621 @@
+configVersion: 1.0.0
+componentName: adc
+coreVersion: 5.8.4
+device: PIC32CM5112GC00100
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: adc
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: csp
+  type: package
+  version: v3.25.1
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments: {}
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: adc
+          x: '17'
+          y: '298'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    ADC_CORE_0_ADC_CHNCFG1:
+      attributes:
+        id: ADC_CORE_0_ADC_CHNCFG1
+      children:
+      - children:
+        - attributes:
+            id: adc
+            value: '134217728'
+          type: Dynamic
+        type: Values
+      type: Hex
+    ADC_CORE_0_ADC_CHNCFG2:
+      attributes:
+        id: ADC_CORE_0_ADC_CHNCFG2
+      children:
+      - children:
+        - attributes:
+            id: adc
+            value: '30720'
+          type: Dynamic
+        type: Values
+      type: Hex
+    ADC_CORE_0_ADC_CHNCFG3:
+      attributes:
+        id: ADC_CORE_0_ADC_CHNCFG3
+      children:
+      - children:
+        - attributes:
+            id: adc
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Hex
+    ADC_CORE_0_ADC_CHNCFG4:
+      attributes:
+        id: ADC_CORE_0_ADC_CHNCFG4
+      children:
+      - children:
+        - attributes:
+            id: adc
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Hex
+    ADC_CORE_0_ADC_CHNCFG5:
+      attributes:
+        id: ADC_CORE_0_ADC_CHNCFG5
+      children:
+      - children:
+        - attributes:
+            id: adc
+            value: '53686272'
+          type: Dynamic
+        type: Values
+      type: Hex
+    ADC_CORE_0_ADC_CMPCTRL:
+      attributes:
+        id: ADC_CORE_0_ADC_CMPCTRL
+      children:
+      - children:
+        - attributes:
+            id: adc
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Hex
+    ADC_CORE_0_ADC_CONVERSION_RATE:
+      attributes:
+        id: ADC_CORE_0_ADC_CONVERSION_RATE
+      children:
+      - children:
+        - attributes:
+            id: adc
+            value: '0.0077'
+          type: Dynamic
+        type: Values
+      type: String
+    ADC_CORE_0_ADC_CORCTRL:
+      attributes:
+        id: ADC_CORE_0_ADC_CORCTRL
+      children:
+      - children:
+        - attributes:
+            id: adc
+            value: '17108018'
+          type: Dynamic
+        type: Values
+      type: Hex
+    ADC_CORE_0_ADC_EVCTRL:
+      attributes:
+        id: ADC_CORE_0_ADC_EVCTRL
+      children:
+      - children:
+        - attributes:
+            id: adc
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: Hex
+    ADC_CORE_0_ADC_INTENSET:
+      attributes:
+        id: ADC_CORE_0_ADC_INTENSET
+      children:
+      - children:
+        - attributes:
+            id: adc
+            value: '2048'
+          type: Dynamic
+        type: Values
+      type: Hex
+    ADC_CORE_0_CH_11_CHNCFG2_CSS:
+      attributes:
+        id: ADC_CORE_0_CH_11_CHNCFG2_CSS
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    ADC_CORE_0_CH_11_CHNCFG4_5_TRGSRC:
+      attributes:
+        id: ADC_CORE_0_CH_11_CHNCFG4_5_TRGSRC
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: '3'
+          type: User
+        type: Values
+      type: KeyValueSet
+    ADC_CORE_0_CH_11_ENABLE:
+      attributes:
+        id: ADC_CORE_0_CH_11_ENABLE
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    ADC_CORE_0_CMPCTRL_CMPEN:
+      attributes:
+        id: ADC_CORE_0_CMPCTRL_CMPEN
+      children:
+      - children:
+        - attributes:
+            id: adc
+            value: 'false'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    ADC_CORE_0_CORCTRL_SCNRTDS:
+      attributes:
+        id: ADC_CORE_0_CORCTRL_SCNRTDS
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    ADC_CORE_0_EVCTRL_CMPEO:
+      attributes:
+        id: ADC_CORE_0_EVCTRL_CMPEO
+      children:
+      - children:
+        - attributes:
+            id: adc
+            value: 'false'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    ADC_CORE_0_EVCTRL_RESRDYEO:
+      attributes:
+        id: ADC_CORE_0_EVCTRL_RESRDYEO
+      children:
+      - children:
+        - attributes:
+            id: readOnly
+          children:
+          - type: Value
+            value: 'false'
+          type: Boolean
+        type: Attributes
+      type: Boolean
+    ADC_CORE_0_EVCTRL_STARTEI:
+      attributes:
+        id: ADC_CORE_0_EVCTRL_STARTEI
+      children:
+      - children:
+        - attributes:
+            id: readOnly
+          children:
+          - type: Value
+            value: 'false'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: adc
+            value: 'false'
+          type: Dynamic
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    ADC_CORE_0_EVCTRL_STARTINV:
+      attributes:
+        id: ADC_CORE_0_EVCTRL_STARTINV
+      children:
+      - children:
+        - attributes:
+            id: readOnly
+          children:
+          - type: Value
+            value: 'false'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            id: adc
+            value: 'false'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    ADC_CORE_CORE_INT_ENABLED:
+      attributes:
+        id: ADC_CORE_CORE_INT_ENABLED
+      children:
+      - children:
+        - attributes:
+            id: adc
+            value: 'true'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    ADC_CTRLD:
+      attributes:
+        id: ADC_CTRLD
+      children:
+      - children:
+        - attributes:
+            id: adc
+            value: '67117824'
+          type: Dynamic
+        type: Values
+      type: Hex
+    ADC_GLOBAL_CONTROL_CLOCK_FREQ:
+      attributes:
+        id: ADC_GLOBAL_CONTROL_CLOCK_FREQ
+      children:
+      - children:
+        - attributes:
+            id: adc
+            value: '1000000'
+          type: Dynamic
+        type: Values
+      type: Integer
+    ADC_GLOBAL_CTRLD_CTLCKDIV:
+      attributes:
+        id: ADC_GLOBAL_CTRLD_CTLCKDIV
+      children:
+      - children:
+        - attributes:
+            value: '35'
+          type: User
+        type: Values
+      type: Integer
+    ADC_CORE_0_CORCTRL_ADCDIV:
+      attributes:
+        id: ADC_CORE_0_CORCTRL_ADCDIV
+      children:
+      - children:
+        - attributes:
+            value: '1'
+          type: User
+        type: Values
+      type: Integer
+    ADC_CORE_0_CORCTRL_SAMC:
+      attributes:
+        id: ADC_CORE_0_CORCTRL_SAMC
+      children:
+      - children:
+        - attributes:
+            value: '50'
+          type: User
+        type: Values
+      type: Integer
+    ADC_CORE_0_CH_11_CHNCFG1_CHNCMPEN:
+      attributes:
+        id: ADC_CORE_0_CH_11_CHNCFG1_CHNCMPEN
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    ADC_CORE_0_INTENSET_CMPHIT:
+      attributes:
+        id: ADC_CORE_0_INTENSET_CMPHIT
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    ADC_CORE_0_CMPCTRL_IEBTWN:
+      attributes:
+        id: ADC_CORE_0_CMPCTRL_IEBTWN
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    ADC_CORE_0_CMPCTRL_IELOLO:
+      attributes:
+        id: ADC_CORE_0_CMPCTRL_IELOLO
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    ADC_CORE_0_CMPCTRL_IEHIHI:
+      attributes:
+        id: ADC_CORE_0_CMPCTRL_IEHIHI
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    ADC_CORE_0_ADC_FLTCTRL:
+      attributes:
+        id: ADC_CORE_0_ADC_FLTCTRL
+      children:
+      - children:
+        - attributes:
+            id: adc
+            value: '0'
+          type: Dynamic
+        type: Values
+      type: Hex
+    ADC_CORE_0_FLTCTRL_FLTEN:
+      attributes:
+        id: ADC_CORE_0_FLTCTRL_FLTEN
+      children:
+      - children:
+        - attributes:
+            value: 'false'
+          type: User
+        type: Values
+      type: Boolean
+    ADC_CORE_0_FLTCTRL_FLTCHNID:
+      attributes:
+        id: ADC_CORE_0_FLTCTRL_FLTCHNID
+      children:
+      - children:
+        - attributes:
+            value: '11'
+          type: User
+        type: Values
+      type: Integer
+    ADC_CORE_0_CORCTRL_STRGLVL:
+      attributes:
+        id: ADC_CORE_0_CORCTRL_STRGLVL
+      children:
+      - children:
+        - attributes:
+            value: Edge
+          type: User
+        type: Values
+      type: Combo
+    ADC_CORE_0_CORCTRL_STRGSRC:
+      attributes:
+        id: ADC_CORE_0_CORCTRL_STRGSRC
+      children:
+      - children:
+        - attributes:
+            value: '4'
+          type: User
+        type: Values
+      type: KeyValueSet
+    ADC_CORE_0_CH_11_CHNCFG1_LVL:
+      attributes:
+        id: ADC_CORE_0_CH_11_CHNCFG1_LVL
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: Level (Trigger as long as Trigger Level is High)
+          type: User
+        type: Values
+      type: Combo
+    ADC_CORE_0_CH_12_ENABLE:
+      attributes:
+        id: ADC_CORE_0_CH_12_ENABLE
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    ADC_CORE_0_CH_12_CHNCFG2_CSS:
+      attributes:
+        id: ADC_CORE_0_CH_12_CHNCFG2_CSS
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    ADC_CORE_0_CH_12_CHNCFG4_5_TRGSRC:
+      attributes:
+        id: ADC_CORE_0_CH_12_CHNCFG4_5_TRGSRC
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: '3'
+          type: User
+        type: Values
+      type: KeyValueSet
+    ADC_CORE_0_INTENSET_EOSRDY:
+      attributes:
+        id: ADC_CORE_0_INTENSET_EOSRDY
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    ADC_CORE_0_CH_13_ENABLE:
+      attributes:
+        id: ADC_CORE_0_CH_13_ENABLE
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    ADC_CORE_0_CH_13_CHNCFG2_CSS:
+      attributes:
+        id: ADC_CORE_0_CH_13_CHNCFG2_CSS
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    ADC_CORE_0_CH_13_CHNCFG4_5_TRGSRC:
+      attributes:
+        id: ADC_CORE_0_CH_13_CHNCFG4_5_TRGSRC
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: '3'
+          type: User
+        type: Values
+      type: KeyValueSet
+    ADC_GLOBAL_CTRLD_VREFSEL:
+      attributes:
+        id: ADC_GLOBAL_CTRLD_VREFSEL
+      children:
+      - children:
+        - attributes:
+            value: '0'
+          type: User
+        type: Values
+      type: KeyValueSet
+    ADC_CORE_0_CH_14_ENABLE:
+      attributes:
+        id: ADC_CORE_0_CH_14_ENABLE
+      children:
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    ADC_CORE_0_CH_14_CHNCFG2_CSS:
+      attributes:
+        id: ADC_CORE_0_CH_14_CHNCFG2_CSS
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: 'true'
+          type: User
+        type: Values
+      type: Boolean
+    ADC_CORE_0_CH_14_CHNCFG4_5_TRGSRC:
+      attributes:
+        id: ADC_CORE_0_CH_14_CHNCFG4_5_TRGSRC
+      children:
+      - children:
+        - attributes:
+            id: visible
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      - children:
+        - attributes:
+            value: '3'
+          type: User
+        type: Values
+      type: KeyValueSet
+  userData: {}
